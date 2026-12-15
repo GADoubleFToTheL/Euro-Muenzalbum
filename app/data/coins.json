@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-15",
   "countries": {
     "AT": {"n": "Österreich", "f": "🇦🇹"},
     "BG": {"n": "Bulgarien", "f": "🇧🇬"},
@@ -68,6 +68,7 @@
     {"id": "AT-2025-5-narzissen", "c": "AT", "y": 2025, "m": 3, "t": "Narzissen", "k": 5, "i": 1},
     {"id": "AT-2026-5-springinsglueck", "c": "AT", "y": 2026, "t": "Spring ins Glück (Neujahrsmünze 2026)", "k": 5, "i": 1},
     {"id": "AT-2026-5-hasentrio", "c": "AT", "y": 2026, "m": 2, "t": "Dürers Hasentrio", "k": 5, "i": 1},
+    {"id": "AT-2027-5-gutenrutsch", "c": "AT", "y": 2027, "t": "Guten Rutsch (Neujahrsmünze 2027)", "k": 5},
     {"id": "AT-2003-25-hall", "c": "AT", "y": 2003, "t": "700 Jahre Stadt Hall", "k": 25, "i": 1, "b": 1},
     {"id": "AT-2004-25-semmering", "c": "AT", "y": 2004, "t": "150 Jahre Semmeringbahn", "k": 25, "i": 1, "b": 1},
     {"id": "AT-2005-25-fernsehen", "c": "AT", "y": 2005, "t": "50 Jahre Fernsehen", "k": 25, "i": 1, "b": 1},
